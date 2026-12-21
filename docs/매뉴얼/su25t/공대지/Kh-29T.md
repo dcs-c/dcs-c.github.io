@@ -33,7 +33,7 @@ Kh-29T는 SU25T의 5번 7번 파일런에 장착이 가능하다
 
 ---
 
-<img width="1832" height="1336" alt="image" src="https://github.com/user-attachments/assets/9c5b3c40-a6ec-48a7-ac54-1273f1be5aa1" />
+<img width="1247" height="931" alt="image" src="https://github.com/user-attachments/assets/6f4dd0ef-05b9-446e-93c6-584a4382e28a" />
 
 적을 찾은 이후에는 화면 정중앙 점 사각형을 적에게 두고 Enter 키를 눌러주면 적에게 락온되며 카메라가 해당 목표물에 고정된다
 
