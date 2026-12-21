@@ -38,3 +38,19 @@ Kh-29T는 SU25T의 5번 7번 파일런에 장착이 가능하다
 적을 찾은 이후에는 화면 정중앙 점 사각형을 적에게 두고 Enter 키를 눌러주면 적에게 락온되며 카메라가 해당 목표물에 고정된다
 
 ---
+
+<img width="1487" height="1312" alt="1" src="https://github.com/user-attachments/assets/5dd23292-53b3-4eac-a590-a026934070aa" />
+
+이후 적에게 다가가면 HUD와 TV에 다음과 같은 정보가 표시된다
+> 1. 최대사거리와 최소사거리 표시계
+> 2. 현재 기체와 락온 된 목표물과의 거리 표시계
+> 3. 사격 가능 표시
+
+---
+
+<img width="1569" height="1019" alt="image" src="https://github.com/user-attachments/assets/73ea14e5-bbea-4879-b746-bae22f4d5884" />
+<img width="1263" height="804" alt="image" src="https://github.com/user-attachments/assets/ca29b487-6e9a-40b4-8eca-b56dd50cc422" />
+<img width="1514" height="1348" alt="image" src="https://github.com/user-attachments/assets/172ec121-2e9e-405c-a3f1-483cdc1b4474" />
+
+이후 무장 발사 버튼 ( Weapon Fire ) 키를 눌러주면 발사된다
+> <img width="864" height="26" alt="image" src="https://github.com/user-attachments/assets/bad135ae-26cf-491e-b6bf-4636024abc89" />
